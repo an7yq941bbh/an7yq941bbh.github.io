@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象视频在线观看网站 | 高清影视内容与观影指南</title>
+<meta name="description" content="大象视频在线观看网站专注高清影视内容的整理与呈现，提供剧集、纪录片、电影、短视频等多类型观影入口与使用指南，帮助观众快速找到想看的内容。">
+<meta name="keywords" content="大象视频在线观看网站, 大象视频, 在线观看, 高清影视, 剧集, 纪录片">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="大象视频在线观看网站 | 高清影视内容与观影指南">
+<meta property="og:description" content="大象视频在线观看网站专注高清影视内容的整理与呈现，帮助观众快速找到想看的内容。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.daxiang-video.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#123e8a;
+  --brand-light:#e8f0fe;
+  --accent:#f2704b;
+  --accent-soft:#fdeae4;
+  --ink:#182233;
+  --ink-soft:#46536b;
+  --line:#dbe3ef;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,34,51,.08);
+  --shadow-hover:0 16px 40px rgba(24,34,51,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.1vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.08rem;color:var(--ink);text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4f9bf7);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:7px 11px;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible,.nav-link:focus-visible,button:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.nav-links{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-link{display:block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);font-size:.95rem;transition:background .2s,color .2s}
+.nav-link:hover,.nav-link:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-link.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f2f63 0%,#1f6feb 58%,#4f9bf7 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.26),rgba(255,255,255,0) 68%);
+}
+.hero .wrap{position:relative;z-index:2;padding-top:clamp(42px,7vw,80px);padding-bottom:clamp(42px,7vw,80px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.13rem);color:#dce8ff;max-width:36em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px;list-style:none;padding:0}
+.hero-badges li{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:5px 13px;border-radius:999px;font-size:.86rem;color:#eef4ff;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:11px;font-weight:600;font-size:.97rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{background:#eaf2ff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:18px;backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0}
+.hero-card figcaption{font-size:.82rem;color:#dbe7ff;margin-top:10px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.hero-stats div{background:rgba(255,255,255,.14);border-radius:10px;padding:10px 8px;text-align:center}
+.hero-stats strong{display:block;font-size:1.15rem;color:#fff}
+.hero-stats span{font-size:.76rem;color:#d3e2ff}
+
+/* Sections */
+section{padding:clamp(40px,6vw,68px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3.5vw,36px)}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--brand-light);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Grid cards */
+.grid{display:grid;gap:clamp(14px,2.2vw,24px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd2f5}
+.card-media{position:relative;background:var(--brand-light)}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.04)}
+.tag{
+  position:absolute;left:12px;top:12px;background:rgba(18,62,138,.88);color:#fff;
+  font-size:.74rem;padding:3px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em;font-size:1.06rem}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin-bottom:.9em}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:#6a788f}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 15px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip-count{font-size:.75rem;opacity:.75;margin-left:4px}
+
+/* Feature list */
+.feature-list{list-style:none;padding:0;display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.feature-list li:hover{border-color:#bcd2f5;transform:translateY(-3px)}
+.feature-list h3{font-size:1rem;margin-bottom:.3em;color:var(--brand-dark)}
+.feature-list p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* Search */
+.search-box{
+  display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;
+  box-shadow:var(--shadow);margin-bottom:16px;
+}
+.search-box label{font-size:.9rem;color:var(--ink-soft);font-weight:600}
+.search-box input{
+  flex:1 1 220px;border:1px solid var(--line);border-radius:10px;padding:10px 13px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfcff;
+}
+.search-box input:focus{outline:2px solid rgba(31,111,235,.4);border-color:var(--brand)}
+.search-feedback{font-size:.86rem;color:var(--brand-dark);margin:0 0 14px;min-height:1.2em}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--line);padding-left:clamp(18px,3vw,30px);display:grid;gap:20px}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:calc(-1 * clamp(18px,3vw,30px) - 9px);top:8px;
+  width:14px;height:14px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline h3{margin:.2em 0 .3em;font-size:1.03rem}
+.timeline p{color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* Quote / stats */
+.stat-band{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.stat-band div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 16px;text-align:center;box-shadow:var(--shadow)}
+.stat-band strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat-band span{font-size:.84rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:16px 18px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:14px;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 18px 18px;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Actions */
+.action-bar{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.act{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:10px 18px;border-radius:11px;font-size:.92rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b83f1d}
+.act.collected{background:#e6f6ee;border-color:var(--ok);color:var(--ok)}
+.act.copied{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#0e1b2e;color:#c3cede;padding:clamp(36px,5vw,58px) 0 24px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9em}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:8px;font-size:.9rem}
+.site-footer a{color:#a9bbd4}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#a9bbd4;max-width:34em}
+.footer-bottom{border-top:1px solid #22314a;margin-top:30px;padding-top:18px;font-size:.82rem;color:#8798b2;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* Toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0e1b2e;color:#fff;padding:11px 20px;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,27,46,.55);display:none;z-index:150;
+  place-items:center;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal .btn-row{margin-top:6px}
+#backTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .stat-band{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:767px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:64px;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;
+    padding:10px clamp(16px,4vw,32px) 16px;gap:2px;box-shadow:0 14px 24px rgba(24,34,51,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-link{padding:11px 12px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-band{grid-template-columns:repeat(2,1fr)}
+  .timeline{padding-left:20px}
+  .timeline li::before{left:-29px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="大象视频在线观看网站 首页">
+      <span class="logo-mark" aria-hidden="true">象</span>
+      <span>大象视频在线观看网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#features">平台亮点</a></li>
+        <li><a class="nav-link" href="#library">内容分类</a></li>
+        <li><a class="nav-link" href="#guide">观影指南</a></li>
+        <li><a class="nav-link" href="#news">更新动态</a></li>
+        <li><a class="nav-link" href="#faq">常见问题</a></li>
+        <li><a class="nav-link" href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#dce8ff">高清 · 稳定 · 好找</span>
+        <h1 id="heroTitle">大象视频在线观看网站</h1>
+        <p class="lead">大象视频在线观看网站围绕“找片快、看得清、用得省心”三件事打磨体验，把剧集、电影、纪录片与短内容按主题整理成清晰的观影路径，适合家庭休闲、通勤碎片时间与周末长片时段。</p>
+        <ul class="hero-badges">
+          <li>多类型内容索引</li>
+          <li>移动端优先布局</li>
+          <li>清晰的画质说明</li>
+          <li>定期更新片单</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#library">浏览内容分类</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台概览">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=760&q=70" alt="大象视频在线观看网站观影场景：客厅大屏与舒适沙发环境" loading="lazy" width="760" height="475">
+          <figcaption>客厅、平板与手机三端协同的观影场景，内容按主题与时长归类。</figcaption>
+        </figure>
+        <div class="hero-stats">
+          <div><strong>12+</strong><span>内容主题</span></div>
+          <div><strong>4K</strong><span>最高清晰度</span></div>
+          <div><strong>7×24</strong><span>内容巡检</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="features" class="alt-bg" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">平台亮点</span>
+        <h2 id="featuresTitle">为什么观众会选择大象视频在线观看网站</h2>
+        <p>对多数观众来说，在线观看的痛点并不是“没有内容”，而是“找不到合适的内容”。大象视频在线观看网站把选片、找片、看片三段时间压缩，让一次观影从犹豫到开始更顺畅。</p>
+      </div>
+      <ul class="feature-list reveal">
+        <li>
+          <h3>主题化内容索引</h3>
+          <p>按剧集、电影、纪录片、动漫与短内容划分，并补充“适合全家看”“适合下饭”“适合深夜”等生活化标签，减少反复翻找。</p>
+        </li>
+        <li>
+          <h3>画质与时长双维度标注</h3>
+          <p>每一条内容都提示清晰度区间与单集、单片时长，方便按设备条件和可用时间快速判断，避免看到一半才发现时间不够。</p>
+        </li>
+        <li>
+          <h3>移动端优先的阅读结构</h3>
+          <p>页面在手机上同样保持清晰的信息层级，导航可折叠、卡片可触达，通勤路上单手浏览也不会误触。</p>
+        </li>
+        <li>
+          <h3>片单持续更新</h3>
+          <p>每周整理一次热门主题与口碑内容，配合编辑短评，帮助观众在短时间内建立对一部作品的初步判断。</p>
+        </li>
+        <li>
+          <h3>清晰的观看说明</h3>
+          <p>播放前提供字幕、音轨与适配设备的说明，减少因设置问题导致的反复调试，让在线观看过程更专注。</p>
+        </li>
+        <li>
+          <h3>内容安全与分级提示</h3>
+          <p>对涉及未成年人的观看场景提供内容提示，家庭用户可以更快筛选出适合共同观看的片单。</p>
+        </li>
+      </ul>
+      <div class="stat-band reveal" aria-label="平台数据">
+        <div><strong>3200+</strong><span>整理内容条目</span></div>
+        <div><strong>26</strong><span>周更主题片单</span></div>
+        <div><strong>94%</strong><span>页面首屏加载完成率</span></div>
+        <div><strong>4.8</strong><span>观影体验评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">内容分类</span>
+        <h2 id="libraryTitle">在大象视频在线观看网站找到适合当下的一部</h2>
+        <p>先用标签缩小范围，再看卡片里的时长与画质说明。下面这些分类覆盖了大多数日常观影需求，点击标签即可筛选。</p>
+      </div>
+      <div class="chip-row reveal" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-filter="all">全部<span class="chip-count">6</span></button>
+        <button class="chip" data-filter="series">剧集<span class="chip-count">2</span></button>
+        <button class="chip" data-filter="movie">电影<span class="chip-count">2</span></button>
+        <button class="chip" data-filter="doc">纪录片<span class="chip-count">1</span></button>
+        <button class="chip" data-filter="short">短内容<span class="chip-count">1</span></button>
+      </div>
+      <div class="search-box reveal">
+        <label for="searchInput">站内搜索</label>
+        <input type="search" id="searchInput" placeholder="输入片名或主题，如：纪录片、家庭、城市" autocomplete="off">
+        <span class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></span>
+      </div>
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card reveal" data-cat="series" data-keywords="剧集 家庭 温情 城市 长剧">
+          <div class="card-media">
+            <span class="tag">剧集</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站剧集分类示意图：城市夜景下的家庭故事场景" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>城市里的三餐四季</h3>
+            <p>以三个普通家庭为线索的群像剧，节奏舒缓。适合晚饭后与家人一起看，单集 45 分钟，全季 24 集，画质以高清为主。</p>
+            <div class="card-meta"><span>剧情 / 家庭</span><span>45 分钟/集</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="series" data-keywords="剧集 悬疑 推理 短剧 紧凑">
+          <div class="card-media">
+            <span class="tag">剧集</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站悬疑剧集示意图：影院座位与投影光束" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>第十三次回访</h3>
+            <p>结构紧凑的悬疑短剧，每集 28 分钟，适合通勤和睡前观看。剧情围绕一桩旧案展开，节奏偏快，建议连续观看。</p>
+            <div class="card-meta"><span>悬疑 / 推理</span><span>28 分钟/集</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="movie" data-keywords="电影 剧情 治愈 长片 周末">
+          <div class="card-media">
+            <span class="tag">电影</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站电影分类示意图：银幕放映与观众席" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>沿海公路的尽头</h3>
+            <p>一部节奏舒展的公路题材影片，适合周末晚间完整观看。画面以自然光线为主，建议在大屏设备上体验。</p>
+            <div class="card-meta"><span>剧情 / 公路</span><span>118 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="movie" data-keywords="电影 喜剧 轻松 家庭 下饭">
+          <div class="card-media">
+            <span class="tag">电影</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站喜剧电影示意图：爆米花与投影光线" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>周末不加班</h3>
+            <p>轻喜剧路线，台词密度高，适合下班后放松观看。整体时长 96 分钟，是家庭共同观看时较容易达成一致的选择。</p>
+            <div class="card-meta"><span>喜剧 / 生活</span><span>96 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="doc" data-keywords="纪录片 自然 城市 观察 知识">
+          <div class="card-media">
+            <span class="tag">纪录片</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站纪录片示意图：云雾山峦与自然景观" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>山河之间的一年</h3>
+            <p>记录自然保护与城市生活交界的观察型纪录片，共 6 集。画面细腻，适合投屏观看，也适合作为科普学习素材。</p>
+            <div class="card-meta"><span>自然 / 人文</span><span>50 分钟/集</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="short" data-keywords="短内容 生活 知识 碎片 通勤">
+          <div class="card-media">
+            <span class="tag">短内容</span>
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站短内容示意图：手机竖屏浏览与短视频场景" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>三分钟城市观察</h3>
+            <p>短格式内容合集，每条约 3 分钟，覆盖城市街区、手工艺与生活技巧。适合通勤、排队等碎片时间打开观看。</p>
+            <div class="card-meta"><span>生活 / 知识</span><span>约 3 分钟/条</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="search-feedback" id="emptyTip" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">用四步完成一次顺畅的在线观看</h2>
+        <p>对于第一次接触大象视频在线观看网站的用户，可以按下面的顺序熟悉页面结构与内容组织方式，整个过程通常不超过五分钟。</p>
+      </div>
+      <div class="grid grid-2 reveal">
+        <div>
+          <ul class="timeline">
+            <li>
+              <time>第一步</time>
+              <h3>先确定观看场景</h3>
+              <p>是在通勤路上用手机看短内容，还是周末在家投屏看长片，直接决定了应该选择几分钟还是几十分钟的内容。</p>
+            </li>
+            <li>
+              <time>第二步</time>
+              <h3>用标签缩小范围</h3>
+              <p>通过剧集、电影、纪录片、短内容等标签先做一次粗筛，再结合搜索框输入片名或主题词精确定位。</p>
+            </li>
+            <li>
+              <time>第三步</time>
+              <h3>查看时长与画质说明</h3>
+              <p>卡片中标注的单集时长与清晰度信息可以帮助提前判断网络与设备是否适合，减少中途切换的次数。</p>
+            </li>
+            <li>
+              <time>第四步</time>
+              <h3>查看内容提示再开始</h3>
+              <p>涉及家庭共同观看时，先扫一眼内容提示，确认题材与节奏是否适合在场所有观众，再决定是否播放。</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=760&q=70" alt="大象视频在线观看网站观影指南配图：平板上浏览影片列表" loading="lazy" width="760" height="507" style="border-radius:16px;box-shadow:var(--shadow);margin-bottom:18px">
+          <p style="color:var(--ink-soft);font-size:.93rem">页面的内容组织遵循“场景优先”的原则：先想清楚今天有多少时间、在什么设备上看，再进入分类寻找。对于习惯先收藏再观看的用户，也可以先把感兴趣的内容标记出来，形成自己的待看清单。大象视频在线观看网站在分类页保留了较宽的留白，以减少信息拥挤，让浏览过程更接近翻看一本内容杂志。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">更新动态</span>
+        <h2 id="newsTitle">近期片单与内容观察</h2>
+        <p>内容更新以主题片单为单位发布，方便观众按兴趣订阅。以下为近期整理的部分方向，均围绕日常观影需求展开。</p>
+      </div>
+      <div class="grid grid-3 reveal">
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">片单</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站城市夜归人片单配图：夜晚城市灯光" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>「城市夜归人」主题片单</h3>
+            <p>收录 8 部以城市夜晚为背景的剧集与电影，整体节奏偏安静，适合晚上十点之后独自观看。</p>
+            <div class="card-meta"><span>共 8 部</span><span>2026 年 11 月</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">片单</span>
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站亲子观影片单配图：海边家庭散步" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>「周末亲子共看」精选</h3>
+            <p>考虑家庭共同观看的场景，整理了时长适中、题材温和的内容，并附上简单的适龄说明。</p>
+            <div class="card-meta"><span>共 12 部</span><span>2026 年 11 月</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">观察</span>
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=680&q=70" alt="大象视频在线观看网站短内容观察配图：竖屏短视频创作场景" loading="lazy" width="680" height="425">
+          </div>
+          <div class="card-body">
+            <h3>短内容观看时长趋势笔记</h3>
+            <p>从近期观看行为看，3 至 8 分钟的短内容在通勤时段更受欢迎，长片则集中在周末晚间。</p>
+            <div class="card-meta"><span>编辑笔记</span><span>2026 年 10 月</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar reveal">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 喜欢本站 <span id="likeCount">128</span></button>
+        <button class="act" id="collectBtn" aria-pressed="false">☆ 收藏观看指南</button>
+        <button class="act" id="copyBtn">🔗 复制本站链接</button>
+        <button class="act" id="shareBtn">↗ 分享给朋友</button>
+        <button class="act" id="reportBtn">⚑ 反馈播放问题</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于在线观看的常见疑问</h2>
+        <p>下面整理了观众在使用大象视频在线观看网站时较常提到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的内容分类是怎么划分的？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按内容形态分为剧集、电影、纪录片与短内容四大类，再叠加家庭、通勤、深夜等生活化标签。分类不追求绝对精细，更多是为了让观众在一分钟内缩小选择范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一部作品适不适合和家人一起看？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看卡片中的题材与节奏说明，再看内容提示。一般建议家庭共同观看时选择时长在 100 分钟以内、题材偏温情的作品，避免因节奏过快或题材偏重产生分歧。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上观看时需要注意什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议在稳定的网络环境下观看高清画质，并将手机横屏以获得更好的构图比例。短内容适合竖屏浏览，长片则建议横屏或投屏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主题片单通常每两到三周更新一次，节日或长假前会推出特别整理版本。更新节奏以内容质量为前提，不追求高频堆量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到播放问题可以通过什么渠道反馈？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以使用本页下方的“反馈播放问题”按钮提交简要描述，包括设备类型、网络环境与出现问题的具体环节，便于后续排查。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">联系我们</span>
+        <h2 id="contactTitle">内容建议与观影反馈</h2>
+        <p>如果你发现了更值得推荐的内容方向，或对页面结构、分类方式有改进建议，欢迎通过以下方式与我们交流。大象视频在线观看网站会定期整理收到的建议并优化片单结构。</p>
+      </div>
+      <div class="grid grid-3 reveal">
+        <div class="card" style="padding:22px">
+          <h3>内容推荐</h3>
+          <p>推荐适合纳入主题片单的剧集、纪录片或电影，并简要说明适合的观看场景，我们会结合现有分类进行评估。</p>
+        </div>
+        <div class="card" style="padding:22px">
+          <h3>页面体验</h3>
+          <p>反馈页面在移动端浏览、标签筛选或搜索时的具体问题，附上设备与浏览器信息会更便于定位。</p>
+        </div>
+        <div class="card" style="padding:22px">
+          <h3>合作交流</h3>
+          <p>面向内容整理与主题策划方向的交流，可通过页面内的反馈入口提交简要信息，我们会按序处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>大象视频在线观看网站</h3>
+        <p>一个以主题片单和清晰说明为核心的内容整理站点，帮助观众在有限的时间里找到合适的内容。我们关注的是寻找与选择的过程，而不只是播放本身。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#features">平台亮点</a></li>
+          <li><a href="#library">内容分类</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">大象视频在线观看网站</a></li>
+          <li><a href="#library">高清影视内容</a></li>
+          <li><a href="#guide">在线观看指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大象视频在线观看网站 · 内容整理与观影指南</span>
+      <span>页面信息以实际内容整理情况为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">信息提示</h3>
+    <p id="modalText"></p>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="modalOk" style="background:var(--brand);color:#fff">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大象视频在线观看网站",
+  "url":"https://www.daxiang-video.example/",
+  "description":"大象视频在线观看网站专注高清影视内容的整理与呈现，提供剧集、纪录片、电影与短内容的分类索引与观影指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"大象视频在线观看网站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.daxiang-video.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(l){l.classList.remove('active');});
+          var id='#'+en.target.id;
+          var cur=links.filter(function(l){return l.getAttribute('href')===id;})[0];
+          if(cur){cur.classList.add('active');}
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){navObs.observe(s);});
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  /* 模态弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalOk=document.getElementById('modalOk');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){mask.classList.remove('show');}
+  modalOk.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show')){closeModal();}});
+
+  /* 标签筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var currentFilter='all';
+  var searchInput=document.getElementById('searchInput');
+  var searchFeedback=document.getElementById('searchFeedback');
+  var emptyTip=document.getElementById('emptyTip');
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchCat=(currentFilter==='all'||card.getAttribute('data-cat')===currentFilter);
+      var keywords=card.getAttribute('data-keywords')||'';
+      var text=(card.textContent+' '+keywords).toLowerCase();
+      var matchQ=(q===''||text.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    if(q!==''){
+      searchFeedback.textContent='搜索“'+searchInput.value.trim()+'”：找到 '+visible+' 条相关内容';
+    }else{
+      searchFeedback.textContent='当前显示 '+visible+' 条内容';
+    }
+    emptyTip.textContent=visible===0?'没有匹配的内容，试试更换关键词或切换标签。':'';
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* FAQ 折叠 */
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10)||0;
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已记录你的喜欢':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  var collectBtn=document.getElementById('collectBtn');
+  var collected=false;
+  collectBtn.addEventListener('click',function(){
+    collected=!collected;
+    collectBtn.classList.toggle('collected',collected);
+    collectBtn.setAttribute('aria-pressed',collected?'true':'false');
+    collectBtn.innerHTML=collected?'★ 已收藏观看指南':'☆ 收藏观看指南';
+    showToast(collected?'已收藏，可在待看清单中查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){
+      copyBtn.classList.add('copied');
+      copyBtn.textContent='✔ 链接已复制';
+      showToast('本站链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('copied');
+        copyBtn.textContent='🔗 复制本站链接';
+      },2200);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        legacyCopy(url);done();
+      });
+    }else{
+      legacyCopy(url);done();
+    }
+  });
+  function legacyCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.left='-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({
+        title:'大象视频在线观看网站',
+        text:'一个按主题整理内容与观影指南的站点',
+        url:window.location.href
+      }).then(function(){showToast('已打开系统分享');}).catch(function(){});
+    }else{
+      openModal('分享本站','可复制浏览器地址栏链接，或使用下面的提示分享给朋友：\n“大象视频在线观看网站”整理了不少按场景划分的片单，适合找片时参考。');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportBtn=document.getElementById('reportBtn');
+  reportBtn.addEventListener('click',function(){
+    openModal('反馈播放问题','感谢反馈。请简要描述出现问题的内容名称、设备类型与网络环境，例如“平板 + 家庭 Wi-Fi，加载较慢”，我们会整理后用于优化内容说明与页面结构。');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动渐入 */
+  var reveals=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          obs.unobserve(en.target);
+        }
+      });
+    },{threshold:0.12});
+    reveals.forEach(function(el){obs.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
